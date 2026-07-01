@@ -1,0 +1,1 @@
+word_list=["paper","umbrella","lamp","house","school","college","office"]
